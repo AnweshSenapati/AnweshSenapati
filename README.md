@@ -1,15 +1,15 @@
 # Anwesh Senapati
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Building+with+Python;Understanding+the+Architecture+Behind+AI+Agents" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Building+with+Python;Understanding+AI+Agent+Architectures" alt="Typing animation" />
 </p>
 
 <p align="center">
-  **Aspiring Software Engineer** · Python & AI Enthusiast
+  Aspiring Software Engineer · Python & AI Enthusiast
 </p>
 
 <p align="center">
-  Interested in intelligent systems, software architecture, and the technology shaping the future.
+  Interested in intelligent systems, software architecture, and emerging technologies.
 </p>
 
 ---
